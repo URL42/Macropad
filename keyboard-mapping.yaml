@@ -34,14 +34,13 @@ layers:
       # Visual Row 3
       - ["cmd-tab",       "cmd-w",         "cmd-n"]        # Switch App, Close Tab, New Window
       # Visual Row 4 (Bottom)
-      - ["shift-cmd-4",          "shift-cmd-5",   "cmd-grave"]        # Screenshot, Screen Recording, Shift Windows
+      - ["shift-cmd-4",   "shift-cmd-5",   "cmd-grave"]    # Screenshot, Record, Switch Window (Cmd+`)
 
     knobs:
-      # Left Knob (Top Left) - BRIGHTNESS
-      # Uses standard Mac F1/F2 keys
-      - ccw: "f1"
-        press: "click"
-        cw: "f2"
+      # Left Knob - TAB SWITCHING
+      - ccw: "ctrl-shift-tab"    # Previous Tab
+        press: "cmd-t"           # New Tab (Cmd+T)
+        cw: "ctrl-tab"           # Next Tab
        
       # Right Knob (Top Right) - MUTE ON PRESS
       - ccw: "volumedown"
@@ -68,8 +67,8 @@ layers:
       # Calendar (G), Mail (H), Ring (I)
       - ["ctrl-cmd-opt-g", "ctrl-cmd-opt-h", "ctrl-cmd-opt-i"]
        
-      # Visual Row 4 - Standard Nav 
-      - ["escape",        "space",         "backspace"]
+      # Visual Row 4 - TBD 
+      - ["enter",        "enter",         "enter"]
 
     knobs:
       # Left Knob - TAB SWITCHING
@@ -77,10 +76,10 @@ layers:
         press: "cmd-t"           # New Tab (Cmd+T)
         cw: "ctrl-tab"           # Next Tab
        
-      # Right Knob - Zooming
-      - ccw: "cmd-minus"         # Cmd-
-        press: "cmd-0"           # Cmd+0
-        cw: "cmd-equal"          # Cmd+
+      # Right Knob (Top Right) - MUTE ON PRESS
+      - ccw: "volumedown"
+        press: "mute"
+        cw: "volumeup"
 
   # =================================================================
   # LAYER 3: PROGRAM COMMANDS & PROMPTS
@@ -101,12 +100,12 @@ layers:
       - ["ctrl-cmd-q",    "enter",        "delete"]        # Lock Screen
 
     knobs:
-      # Left Knob - TIME TRAVEL (Undo/Redo)
-      - ccw: "cmd-z"               # Undo
-        press: "cmd-shift-z"       # Redo
-        cw: "cmd-shift-z"        # Redo
+      # Left Knob - TAB SWITCHING
+      - ccw: "ctrl-shift-tab"    # Previous Tab
+        press: "cmd-t"           # New Tab (Cmd+T)
+        cw: "ctrl-tab"           # Next Tab
        
-      # Right Knob - FONT SIZE / DISPLAY
-      - ccw: "cmd-minus"         # Cmd-
-        press: "f11"               # Show Desktop
-        cw: "cmd-equal"          # Cmd+
+      # Right Knob (Top Right) - MUTE ON PRESS
+      - ccw: "volumedown"
+        press: "mute"
+        cw: "volumeup"
